@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>KAOLY · Stamp selftests</title>
+<link rel="stylesheet" href="assets/kaoly/tokens.css">
+<style>body{background:#ebe6e7;color:#1a1214;font:16px "IBM Plex Mono",monospace;margin:5vw}h1{font-family:"Bodoni Moda",serif}pre{line-height:1.6}</style>
+<h1>KAOLY · Stamp selftests</h1><pre id="result" aria-live="polite">Running…</pre>
+<script type="module">
+import {selftest} from "./stamp.js";
+try {
+  const results=await selftest("all");
+  document.querySelector("#result").textContent=Object.entries(results).map(([name,value])=>name+"  "+value).join("\n");
+} catch(e){document.querySelector("#result").textContent="FAIL "+e.message;}
+</script></html>
