@@ -6,7 +6,7 @@
 <script type="module">
 import {selftest} from "./stamp.js";
 try {
-  const results=await selftest("all");
+  const results=await selftest(new URLSearchParams(location.search).get("selftest") || "all");
   document.querySelector("#result").textContent=Object.entries(results).map(([name,value])=>name+"  "+value).join("\n");
 } catch(e){document.querySelector("#result").textContent="FAIL "+e.message;}
 </script></html>

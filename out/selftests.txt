@@ -1,0 +1,6 @@
+gpu  PASS
+fallback  PASS
+duo  PASS
+dither  PASS
+png  PASS
+rm  PASS
